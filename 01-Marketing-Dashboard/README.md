@@ -153,7 +153,7 @@ These findings describe the demo data and should not be interpreted as real-worl
 
 **Internship:** NexLevr-Data Analyst Internship  
 **Track:** Intermediate  
-**Project/ Quest 1 :** Marketing Dashboard  
+**Project / Quest 1 :** Marketing Dashboard  
 **Tools:** Power BI, Power Query, DAX
 
 This project demonstrates practical experience in data cleaning, validation, data modeling, KPI development, and interactive business intelligence reporting.
