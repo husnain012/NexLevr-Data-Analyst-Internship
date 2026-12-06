@@ -19,11 +19,17 @@ The project analyzes website traffic, conversions, marketing campaign spending, 
 
 The project uses three demo datasets:
 
-| Dataset | Records | Description |
-|---|---:|---|
-| marketing-campaigns.csv | 1,000 | Campaign spend, revenue, conversions, impressions, and clicks |
-| website-traffic.csv | 1,000 | Website sessions, traffic channels, conversions, and revenue |
-| content-performance.csv | 60 | Content impressions, clicks, and engagements |
+## Datasets
+
+The project uses three datasets:
+
+| Dataset | Records | Source | Description |
+|---|---:|---|---|
+| marketing-campaigns.csv | 1,000 | DataBrighten (External Dataset) | Campaign spend, revenue, conversions, impressions, and clicks |
+| website-traffic.csv | 1,000 | DataBrighten (External Dataset) | Website sessions, traffic channels, conversions, and revenue |
+| content-performance.csv | 60 | Self-Generated (Synthetic Data) | Content impressions, clicks, and engagements |
+
+**Note:** The marketing campaigns and website traffic datasets were obtained from DataBrighten, while the content performance dataset was generated specifically for this project to fulfill the content analysis requirement. All three datasets are used for demonstration and portfolio purposes and should not be treated as an integrated marketing attribution system.
 
 **Note:** These are demo datasets. The content-performance dataset contains synthetic data created for this project. The three datasets are not an integrated attribution system.
 
