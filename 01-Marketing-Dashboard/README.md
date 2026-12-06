@@ -31,8 +31,6 @@ The project uses three datasets:
 
 **Note:** The marketing campaigns and website traffic datasets were obtained from DataBrighten, while the content performance dataset was generated specifically for this project to fulfill the content analysis requirement. All three datasets are used for demonstration and portfolio purposes and should not be treated as an integrated marketing attribution system.
 
-**Note:** These are demo datasets. The content-performance dataset contains synthetic data created for this project. The three datasets are not an integrated attribution system.
-
 ## Data Cleaning & Preparation
 
 Performed data preparation using Power Query:
