@@ -2,15 +2,23 @@
 
 ## Project Overview
 
-This project was completed as Task 2 of my Data Analyst Internship at NEXLEVR. The objective was to analyze three months of social media performance, identify high-performing content formats, platforms, and categories, and provide actionable business recommendations.
+This project was completed as Task 2 of my Data Analyst Internship at NEXLEVR. It focuses on analyzing three months of social media performance using Excel and Power Query to identify performance patterns and develop actionable business recommendations.
+
+## Project Context
+
+UrbanThread Apparel is a fictional clothing brand using Instagram and Facebook to promote its products and engage with its audience.
+
+This project simulates a business scenario where the marketing team needs to identify which content formats, platforms, and categories generate stronger engagement and more link clicks.
+
+The analysis supports content planning, marketing resource allocation, and data-driven social media strategy.
 
 ## Business Objective
 
-- Identify the most engaging content formats.
-- Compare Instagram and Facebook performance.
+- Identify the most effective content formats for audience engagement.
+- Compare Instagram and Facebook performance to support resource allocation.
 - Evaluate content categories based on engagement and link clicks.
 - Analyze monthly performance trends.
-- Develop three data-driven insights and recommendations.
+- Develop three actionable recommendations to support social media strategy.
 
 ## Dataset
 
